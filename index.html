@@ -87,4 +87,23 @@
  <footer>
    <p>nataly -2026 </p>
  </footer>
+ <script>
+   // Funcionalidad 1: modo oscuro / claro
+   const modoBtn = document.getElementById("modo-btn");
+   modoBtn.addEventListener("click", () => {
+     document.body.classList.toggle("oscuro");
+     modoBtn.textContent = document.body.classList.contains("oscuro")
+       ? "☀️ Modo claro"
+       : "🌙 Modo oscuro";
+   });
+   // Funcionalidad 2: mensaje al hacer clic
+   const saludoBtn = document.getElementById("saludo-btn");
+   const mensaje = document.getElementById("mensaje-saludo");
+   saludoBtn.addEventListener("click", () => {
+     mensaje.textContent = "¡Gracias por visitar mi portafolio! 🚀";
+   });
+ </script>
+</body>
+</html>
+
  
